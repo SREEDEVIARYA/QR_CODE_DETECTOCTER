@@ -1,0 +1,18 @@
+body{
+    text-align:center;
+    font-family:Arial;
+    background:#f5f5f5;
+}
+
+h1{
+    color:#333;
+}
+
+.camera{
+    margin-top:20px;
+}
+
+img{
+    border:5px solid black;
+    border-radius:10px;
+}
